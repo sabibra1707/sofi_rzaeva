@@ -387,3 +387,42 @@ a:focus-visible {
     break-after: avoid;
   }
 }
+
+/* Финальная корректировка оформления */
+
+.legal-label {
+  color: var(--muted);
+}
+
+@media (min-width: 601px) {
+  body {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .legal-main {
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+
+  .legal-date {
+    margin-bottom: 24px;
+  }
+
+  .legal-section {
+    margin-bottom: 20px;
+  }
+
+  .legal-section h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  .legal-section p {
+    margin-bottom: 8px;
+  }
+}
