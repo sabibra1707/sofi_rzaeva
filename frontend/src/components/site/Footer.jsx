@@ -126,7 +126,31 @@ export const Footer = () => (
 
             <ul className="space-y-3 text-sm text-zinc-400">
 
-              {/* Ссылки на документы добавим здесь */}
+              
+<li>
+  <a href="/privacy/" className="hover:text-neon transition-colors">
+    Политика обработки персональных данных
+  </a>
+</li>
+
+<li>
+  <a href="/consent/" className="hover:text-neon transition-colors">
+    Согласие на обработку персональных данных
+  </a>
+</li>
+
+<li>
+  <a href="/offer/" className="hover:text-neon transition-colors">
+    Общие условия оказания услуг
+  </a>
+</li>
+
+<li>
+  <a href="/cookies/" className="hover:text-neon transition-colors">
+    Политика использования файлов cookie
+  </a>
+</li>
+
 
               <li>
                 <button
